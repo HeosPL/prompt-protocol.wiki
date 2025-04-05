@@ -1,6 +1,6 @@
 📘 Using PromptProtocol.sendPromptToChat()
 
-The PromptProtocol.sendPromptToChat() method allows you to insert a skill test prompt directly into the chat, without showing the dialog.
+# The PromptProtocol.sendPromptToChat() method allows you to insert a skill test prompt directly into the chat, without showing the dialog.
 
 This is useful for:
 
@@ -58,4 +58,4 @@ PromptProtocol.sendPromptToChat({
 
 ***
 
-## Got more ideas or need a more advanced setup (multi-prompt, whisper, pre-rolled test)? Open an issue or start a discussion. 👊
+**Got more ideas or need a more advanced setup (multi-prompt, whisper, pre-rolled test)? Open an issue or start a discussion. 👊**
